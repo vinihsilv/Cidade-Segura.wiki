@@ -2,7 +2,7 @@
 
 <table>
   <tr>
-    <th>Cabeçalho 1</th>
+    <th>Código Fonte</th>
   </tr>
   <tr>
     <td>Linha 1, Coluna 1</td>
