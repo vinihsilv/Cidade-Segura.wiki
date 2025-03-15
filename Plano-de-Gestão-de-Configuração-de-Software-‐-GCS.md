@@ -46,6 +46,24 @@
   </tr>
   <tr>
     <td>Responsável</td>
-    <td>Equipe de infraestrtura</td>
+    <td>Equipe de infraestrutura</td>
   </tr>
 </table>
+<table>
+  <tr>
+    <th>Versão da linguagem de programação</th>
+  </tr>
+  <tr>
+    <td>Autor</td>
+    <td>Python</td>
+  </tr>
+  <tr>
+    <td>Objetivo</td>
+    <td>Manter a versão do código uniforme para todos os desenvolvedores</td>
+  </tr>
+  <tr>
+    <td>Responsável</td>
+    <td>Equipe de desenvolvedores</td>
+  </tr>
+</table>
+
