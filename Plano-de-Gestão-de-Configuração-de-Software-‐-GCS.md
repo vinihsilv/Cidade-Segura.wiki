@@ -16,10 +16,10 @@
     <td>Equipe Desenvolvedores</td>
   </tr>
   <tr>
-    <th>Servidor Web</th>
-  </tr>
 </table>
 <table>
+    <th>Servidor Web</th>
+  </tr>
   <tr>
     <td>Autor</td>
     <td>AWS</td>
