@@ -15,9 +15,9 @@
     <td>Responsável</td>
     <td>Equipe Desenvolvedores</td>
   </tr>
-  <tr>
 </table>
 <table>
+<tr>
     <th>Servidor Web</th>
   </tr>
   <tr>
