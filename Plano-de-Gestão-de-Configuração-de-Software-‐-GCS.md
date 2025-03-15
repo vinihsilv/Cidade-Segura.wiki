@@ -66,4 +66,22 @@
     <td>Equipe de desenvolvedores</td>
   </tr>
 </table>
+<table>
+  <tr>
+    <th>Dependência de bibliotecas externas</th>
+  </tr>
+  <tr>
+    <td>Autor</td>
+    <td>Autores das bibliotecas</td>
+  </tr>
+  <tr>
+    <td>Objetivo</td>
+    <td>Manter as bibliotecas do código atualizadas para todos os desenvolvedores</td>
+  </tr>
+  <tr>
+    <td>Responsável</td>
+    <td>Equipe de desenvolvedores</td>
+  </tr>
+</table>
+
 
