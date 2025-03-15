@@ -100,5 +100,22 @@
     <td>Equipe de desenvolvedores</td>
   </tr>
 </table>
+<table>
+  <tr>
+    <th>Contrato com prefeitura</th>
+  </tr>
+  <tr>
+    <td>Autor</td>
+    <td>Prefeitura e Departamento jurídico</td>
+  </tr>
+  <tr>
+    <td>Objetivo</td>
+    <td>Atualização do contrato</td>
+  </tr>
+  <tr>
+    <td>Responsável</td>
+    <td>Departamento jurídico</td>
+  </tr>
+</table>
 
 
