@@ -1,0 +1,7 @@
+## Feedback de denúncias
+
+![image](https://github.com/user-attachments/assets/6f30e292-535f-45d0-8e65-c862a9e146aa)
+
+## Cadastro de Alertas
+
+![image](https://github.com/user-attachments/assets/55b537c8-2faa-408e-a977-b30acebd8ab7)
