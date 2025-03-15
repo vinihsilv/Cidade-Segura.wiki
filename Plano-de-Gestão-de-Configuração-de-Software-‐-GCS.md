@@ -1,5 +1,6 @@
 ## Itens de Configuração (ICs)
 <table>
+<td>
   <tr>
     <th>Código Fonte</th>
   </tr>
@@ -15,6 +16,7 @@
     <td>Responsável</td>
     <td>Equipe Desenvolvedores</td>
   </tr>
+</td>
 <tr>
     <th>Servidor Web</th>
   </tr>
