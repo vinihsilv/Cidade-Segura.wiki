@@ -142,6 +142,9 @@
     <td>Responsável</td>
     <td>Responsável: Equipe de engenharia de software</td>
   </tr>
+ <tr>
+    <th>Acesso ao banco de dados</th>
+  </tr>
   <tr>
     <td>Autor</td>
     <td>AWS</td>
