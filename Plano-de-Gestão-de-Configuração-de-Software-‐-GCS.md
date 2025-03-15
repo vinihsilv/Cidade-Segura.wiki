@@ -15,8 +15,6 @@
     <td>Responsável</td>
     <td>Equipe Desenvolvedores</td>
   </tr>
-</table>
-<table>
 <tr>
     <th>Servidor Web</th>
   </tr>
@@ -32,8 +30,7 @@
     <td>Responsável</td>
     <td>Equipe de desenvolvedores</td>
   </tr>
-</table>
-<table>
+
   <tr>
     <th>Hardware</th>
   </tr>
@@ -49,8 +46,7 @@
     <td>Responsável</td>
     <td>Equipe de infraestrutura</td>
   </tr>
-</table>
-<table>
+
   <tr>
     <th>Versão da linguagem de programação</th>
   </tr>
@@ -66,8 +62,7 @@
     <td>Responsável</td>
     <td>Equipe de desenvolvedores</td>
   </tr>
-</table>
-<table>
+
   <tr>
     <th>Dependência de bibliotecas externas</th>
   </tr>
@@ -83,8 +78,7 @@
     <td>Responsável</td>
     <td>Equipe de desenvolvedores</td>
   </tr>
-</table>
-<table>
+
   <tr>
     <th>Sistema Operacional</th>
   </tr>
@@ -100,8 +94,7 @@
     <td>Responsável</td>
     <td>Equipe de desenvolvedores</td>
   </tr>
-</table>
-<table>
+
   <tr>
     <th>Contrato com prefeitura</th>
   </tr>
@@ -117,8 +110,7 @@
     <td>Responsável</td>
     <td>Departamento jurídico</td>
   </tr>
-</table>
-<table>
+
   <tr>
     <th>Acesso de APIs</th>
   </tr>
@@ -134,8 +126,7 @@
     <td>Responsável</td>
     <td>Equipe de desenvolvedores</td>
   </tr>
-</table>
-<table>
+
   <tr>
     <th>Acesso ao banco de dados</th>
   </tr>
