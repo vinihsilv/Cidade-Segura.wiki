@@ -128,7 +128,19 @@
   </tr>
 
   <tr>
-    <th>Acesso ao banco de dados</th>
+    <th>Documentação de processos</th>
+  </tr>
+  <tr>
+    <td>Autor</td>
+    <td>Equipe de engenharia de software</td>
+  </tr>
+  <tr>
+    <td>Objetivo</td>
+    <td>Manter documentação atualizada de todos os processos do software</td>
+  </tr>
+  <tr>
+    <td>Responsável</td>
+    <td>Equipe de desenvolvedores</td>
   </tr>
   <tr>
     <td>Autor</td>
@@ -140,7 +152,7 @@
   </tr>
   <tr>
     <td>Responsável</td>
-    <td>Equipe de desenvolvedores</td>
+    <td>Equipe de engenharia de software</td>
   </tr>
 </table>
 
