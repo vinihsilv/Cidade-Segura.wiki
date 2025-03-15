@@ -140,7 +140,7 @@
   </tr>
   <tr>
     <td>Responsável</td>
-    <td>Equipe de desenvolvedores</td>
+    <td>Responsável: Equipe de engenharia de software</td>
   </tr>
   <tr>
     <td>Autor</td>
