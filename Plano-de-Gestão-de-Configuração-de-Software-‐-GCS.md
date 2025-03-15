@@ -18,6 +18,8 @@
   <tr>
     <th>Servidor Web</th>
   </tr>
+</table>
+<table>
   <tr>
     <td>Autor</td>
     <td>AWS</td>
