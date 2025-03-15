@@ -83,5 +83,22 @@
     <td>Equipe de desenvolvedores</td>
   </tr>
 </table>
+<table>
+  <tr>
+    <th>Sistema Operacional</th>
+  </tr>
+  <tr>
+    <td>Autor</td>
+    <td>Windows</td>
+  </tr>
+  <tr>
+    <td>Objetivo</td>
+    <td>Manter a mesma versão do sistema para todos os desenvolvedores</td>
+  </tr>
+  <tr>
+    <td>Responsável</td>
+    <td>Equipe de desenvolvedores</td>
+  </tr>
+</table>
 
 
