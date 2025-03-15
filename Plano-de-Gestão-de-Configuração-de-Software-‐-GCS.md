@@ -4,14 +4,14 @@
   </tr>
   <tr>
     <td>Autor</td>
-    <td></td>
+    <td>Equipe de desenvolvedores</td>
   </tr>
   <tr>
     <td>Descrição</td>
-    <td></td>
+    <td>Código utilizado para desenvolvimento do sistema</td>
   </tr>
   <tr>
     <td>Responsável</td>
-    <td></td>
+    <td>Equipe Desenvolvedores</td>
   </tr>
 </table>
