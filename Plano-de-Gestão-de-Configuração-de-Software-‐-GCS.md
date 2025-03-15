@@ -134,4 +134,21 @@
     <td>Equipe de desenvolvedores</td>
   </tr>
 </table>
+<table>
+  <tr>
+    <th>Acesso ao banco de dados</th>
+  </tr>
+  <tr>
+    <td>Autor</td>
+    <td>AWS</td>
+  </tr>
+  <tr>
+    <td>Objetivo</td>
+    <td>Garantir o acesso atualizado e sem erros dos bancos de dados</td>
+  </tr>
+  <tr>
+    <td>Responsável</td>
+    <td>Equipe de desenvolvedores</td>
+  </tr>
+</table>
 
