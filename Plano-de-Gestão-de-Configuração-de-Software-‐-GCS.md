@@ -117,5 +117,21 @@
     <td>Departamento jurídico</td>
   </tr>
 </table>
-
+<table>
+  <tr>
+    <th>Acesso de APIs</th>
+  </tr>
+  <tr>
+    <td>Autor</td>
+    <td>Autores das APIs</td>
+  </tr>
+  <tr>
+    <td>Objetivo</td>
+    <td>Garantir o acesso atualizado e sem erros das APIs</td>
+  </tr>
+  <tr>
+    <td>Responsável</td>
+    <td>Equipe de desenvolvedores</td>
+  </tr>
+</table>
 
