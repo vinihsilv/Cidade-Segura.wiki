@@ -1,6 +1,9 @@
-## Feedback de denúncias
+## Cadastro de Denúncias
 
 ![image](https://github.com/user-attachments/assets/36d2a750-558d-4483-b19c-cb5dce13a0c6)
+
+## Feedback de Denúncias
+
 
 ## Cadastro de Alertas
 
