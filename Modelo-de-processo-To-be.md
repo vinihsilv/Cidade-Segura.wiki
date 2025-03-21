@@ -1,10 +1,10 @@
 ## Cadastro de Denúncias
 
-![image](https://github.com/user-attachments/assets/36d2a750-558d-4483-b19c-cb5dce13a0c6)
+![image](https://github.com/user-attachments/assets/deb90190-8be5-401a-a735-6298cad3d8f5)
 
 ## Feedback de Denúncias
 
-![image](https://github.com/user-attachments/assets/6f30e292-535f-45d0-8e65-c862a9e146aa)
+![image](https://github.com/user-attachments/assets/c1397a46-8ccd-47f0-bf57-81f918b8e9b3)
 
 ## Cadastro de Alertas
 
