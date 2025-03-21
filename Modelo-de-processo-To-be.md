@@ -5,3 +5,8 @@
 ## Cadastro de Alertas
 
 ![image](https://github.com/user-attachments/assets/55b537c8-2faa-408e-a977-b30acebd8ab7)
+
+## Exportação de Relatório
+
+![image](https://github.com/user-attachments/assets/078f45f8-da71-4cae-9429-6ead226eaa55)
+
