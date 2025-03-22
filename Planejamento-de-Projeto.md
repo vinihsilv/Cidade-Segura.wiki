@@ -133,7 +133,7 @@ td
 
 <body link="#467886" vlink="#96607D">
 
-## Priorização de historias
+
 
 ID | DESCRIÇÃO | PRIO | STORIE POINTS
 -- | -- | -- | --
