@@ -170,21 +170,20 @@
 </table>
 
 ## Regras para Identificação dos ICs
-
-Nome único e claro: Utilize nomes claros e objetivos para cada IC. 
+- Nome único e claro: Utilize nomes claros e objetivos para cada IC. 
 
 Exemplos:
 `codigo-fonte-backend-v1.0`
 `servidor-web-aws-v1.0`
 `python-3.9.7`
 
-Versão: Indique a versão de cada IC no nome para acompanhar as mudanças.
+- Versão: Indique a versão de cada IC no nome para acompanhar as mudanças.
 
 Exemplos:
 `python-3.9.7`
 `db-aws-v1.0`
 
-Responsável: Defina claramente quem é o responsável por cada IC para facilitar a comunicação e manutenção.
+- Responsável: Defina claramente quem é o responsável por cada IC para facilitar a comunicação e manutenção.
 
 ## Regras para Organização no Repositório
 
