@@ -35,6 +35,7 @@
 
   <tr>
     <th>Hardware</th>
+    <th>hardware-v1.0</th>
   </tr>
   <tr>
     <td>Autor</td>
@@ -68,6 +69,7 @@
 
   <tr>
     <th>Dependência de bibliotecas externas</th>
+    <th>bibliotecas-externas-v1.0</th>
   </tr>
   <tr>
     <td>Autor</td>
@@ -84,10 +86,11 @@
 
   <tr>
     <th>Sistema Operacional</th>
+    <th>so-windows-11</th>
   </tr>
   <tr>
     <td>Autor</td>
-    <td>Windows</td>
+    <td>Windows 11</td>
   </tr>
   <tr>
     <td>Objetivo</td>
@@ -100,6 +103,7 @@
 
   <tr>
     <th>Contrato com prefeitura</th>
+    <th>contrato-prefeitura-v1.0</th>
   </tr>
   <tr>
     <td>Autor</td>
@@ -116,6 +120,7 @@
 
   <tr>
     <th>Acesso de APIs</th>
+    <th>acesso-apis-v1.0</th>
   </tr>
   <tr>
     <td>Autor</td>
@@ -132,6 +137,7 @@
 
   <tr>
     <th>Documentação de processos</th>
+    <th>documentacao-processos-v1.0</th>
   </tr>
   <tr>
     <td>Autor</td>
@@ -147,6 +153,7 @@
   </tr>
  <tr>
     <th>Acesso ao banco de dados</th>
+    <th>db-aws-v1.0</th>
   </tr>
   <tr>
     <td>Autor</td>
