@@ -171,8 +171,6 @@
 
 ## Regras para Organização no Repositório
 
-### Estrutura do Repositório:
-
 - Organize os ICs por categorias claras dentro do repositório. 
 Exemplo:
 
