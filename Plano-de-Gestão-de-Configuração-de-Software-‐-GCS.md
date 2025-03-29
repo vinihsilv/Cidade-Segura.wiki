@@ -171,20 +171,24 @@
 
 ## Regras para Organização no Repositório
 
-- Organize os ICs por categorias claras dentro do repositório. 
-Exemplo:
+### Organização
+Organize os ICs por categorias claras dentro do repositório.
 
+Exemplo:
 `codigo-fonte`
 `infraestrutura`
 `documentacao`
 `contratos`
 
-- Nomes e Versões: Utilize a convenção de nomenclatura padrão para identificar claramente ICs e suas versões, como:
+### Nomes e Versões
+Utilize a convenção de nomenclatura padrão para identificar claramente ICs e suas versões.
 
+Exemplo: 
 `codigo-fonte-backend-v1.0`
 `servidor-web-aws-v1.0`
 
-- Backup e Recuperação: Sempre faça backups regulares dos ICs críticos, como banco de dados e código fonte.
+### Backup e Recuperação: 
+- Sempre faça backups regulares dos ICs críticos, como banco de dados e código fonte.
 
 ## Regras para Controle de Mudanças e Versionamento
 
