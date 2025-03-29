@@ -2,6 +2,7 @@
 <table>
   <tr>
     <th>Código Fonte</th>
+    <th>codigo-fonte-backend-v1.0</th>
   </tr>
   <tr>
     <td>Autor</td>
@@ -17,6 +18,7 @@
   </tr>
 <tr>
     <th>Servidor Web</th>
+    <th>servidor-web-aws-v1.0</th>
   </tr>
   <tr>
     <td>Autor</td>
@@ -40,7 +42,7 @@
   </tr>
   <tr>
     <td>Objetivo</td>
-    <td></td>
+    <td>Suportar o sistema operacional, os programas necessários e hostear o servidor web</td>
   </tr>
   <tr>
     <td>Responsável</td>
@@ -49,10 +51,11 @@
 
   <tr>
     <th>Versão da linguagem de programação</th>
+    <th>python-3.9.7</th>
   </tr>
   <tr>
     <td>Autor</td>
-    <td>Python</td>
+    <td>Python Versão 3.9.7</td>
   </tr>
   <tr>
     <td>Objetivo</td>
