@@ -188,18 +188,18 @@ Exemplo:
 
 ## Regras para Controle de Mudanças e Versionamento
 
-### Controle de Versão:
+### Controle de Versão
 Utilize Git para controlar as versões dos ICs.
 
 Exemplo:
 `python-3.9.7 → python-3.9.8 (se houver atualização)`
 
-### Commits e Pull Requests:
+### Commits e Pull Requests
 
 Cada alteração deve ser registrada com uma mensagem de commit clara e objetiva. 
 Todas as mudanças devem ser feitas via pull request e revisadas pela equipe.
 
-### Testes e Validação:
+### Testes e Validação
 Certifique-se de que todos os ICs críticos (como o código-fonte e o banco de dados) sejam testados automaticamente antes de serem integrados.
 
 
