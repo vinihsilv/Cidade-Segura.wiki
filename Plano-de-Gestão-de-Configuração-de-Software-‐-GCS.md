@@ -169,3 +169,39 @@
   </tr>
 </table>
 
+## Regras para Organização no Repositório
+
+### Estrutura do Repositório:
+
+- Organize os ICs por categorias claras dentro do repositório. 
+Exemplo:
+
+`codigo-fonte`
+`infraestrutura`
+`documentacao`
+`contratos`
+
+- Nomes e Versões: Utilize a convenção de nomenclatura padrão para identificar claramente ICs e suas versões, como:
+
+`codigo-fonte-backend-v1.0`
+`servidor-web-aws-v1.0`
+
+- Backup e Recuperação: Sempre faça backups regulares dos ICs críticos, como banco de dados e código fonte.
+
+## Regras para Controle de Mudanças e Versionamento
+
+### Controle de Versão:
+Utilize Git para controlar as versões dos ICs.
+
+Exemplo:
+`python-3.9.7 → python-3.9.8 (se houver atualização)`
+
+### Commits e Pull Requests:
+
+Cada alteração deve ser registrada com uma mensagem de commit clara e objetiva. 
+Todas as mudanças devem ser feitas via pull request e revisadas pela equipe.
+
+### Testes e Validação:
+Certifique-se de que todos os ICs críticos (como o código-fonte e o banco de dados) sejam testados automaticamente antes de serem integrados.
+
+
