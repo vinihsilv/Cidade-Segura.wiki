@@ -182,7 +182,7 @@ Versão: Indique a versão de cada IC no nome para acompanhar as mudanças.
 
 Exemplos:
 `python-3.9.7`
-`django-3.2.8`
+`db-aws-v1.0`
 
 Responsável: Defina claramente quem é o responsável por cada IC para facilitar a comunicação e manutenção.
 
