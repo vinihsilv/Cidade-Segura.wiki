@@ -1,1 +1,1 @@
-![Casos_De_Uso](https://github.com/user-attachments/assets/4205b14a-94f5-4eb8-8f03-df2754a698b0)
+![Casos_De_Uso](https://github.com/user-attachments/assets/3ad98e06-3b0a-40d4-bbee-3de86eea54a0)
