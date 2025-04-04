@@ -5,7 +5,7 @@
 
 ## Feedback de Denúncias
 
-![image](https://github.com/user-attachments/assets/d97f42a2-cef6-4062-9929-a3c96f9ca5d3)
+![Diagrama_Feedback](https://github.com/user-attachments/assets/76a9f2b8-a31e-4350-8f52-1d5b17bec748)
 
 ## Cadastro de Alertas
 
