@@ -14,7 +14,8 @@
 
 ## Exportação de Relatório
 
-![image](https://github.com/user-attachments/assets/cdcc90cf-cbd6-4e82-a564-02e7d2b9625a)
+![image](https://github.com/user-attachments/assets/01332678-da24-4956-b52c-61a7b60e3410)
+
 
 
 
