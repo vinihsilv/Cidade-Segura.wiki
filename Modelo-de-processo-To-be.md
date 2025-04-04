@@ -12,7 +12,7 @@
 
 ![image](https://github.com/user-attachments/assets/55b537c8-2faa-408e-a977-b30acebd8ab7)
 
-## Exportação de Relatório
+## Exportação de Relatório de denúncias
 
 ![image](https://github.com/user-attachments/assets/01332678-da24-4956-b52c-61a7b60e3410)
 
