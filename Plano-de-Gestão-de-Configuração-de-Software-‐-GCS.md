@@ -183,12 +183,12 @@ Exemplos:
 `python-3.9.7`
 `db-aws-v1.0`
 
-- Responsável: Defina claramente quem é o responsável por cada IC para facilitar a comunicação e manutenção.
+- Responsável: Definição clara de quem é o responsável por cada IC para facilitar a comunicação e manutenção.
 
 ## Regras para Organização no Repositório
 
 ### Organização
-- Organize os ICs por categorias claras dentro do repositório.
+- Organização de ICs por categorias claras dentro do repositório.
 
 Exemplo:
 `codigo-fonte`
@@ -197,7 +197,7 @@ Exemplo:
 `contratos`
 
 ### Nomes e Versões
-- Utilize a convenção de nomenclatura padrão para identificar claramente ICs e suas versões.
+- Utilizar convenção para nomenclaturas padrão para identificar claramente ICs e suas versões.
 
 Exemplo: 
 `codigo-fonte-backend-v1.0`
@@ -209,7 +209,7 @@ Exemplo:
 ## Regras para Controle de Mudanças e Versionamento
 
 ### Controle de Versão
-- Utilize Git para controlar as versões dos ICs.
+- Utilização do Git para controlar as versões dos ICs.
 
 Exemplo:
 `python-3.9.7 → python-3.9.8 (se houver atualização)`
