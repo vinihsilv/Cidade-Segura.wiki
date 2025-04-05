@@ -13,50 +13,6 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:////Users/cauejocs/Library/Group%20Containers/UBF8T346G9.Office/TemporaryItems/msohtmlclip/clip.htm">
 <link rel=File-List
 href="file:////Users/cauejocs/Library/Group%20Containers/UBF8T346G9.Office/TemporaryItems/msohtmlclip/clip_filelist.xml">
-<style>
-<!--table
-	{mso-displayed-decimal-separator:"\,";
-	mso-displayed-thousand-separator:"\.";}
-@page
-	{margin:.79in .51in .79in .51in;
-	mso-header-margin:.31in;
-	mso-footer-margin:.31in;}
-tr
-	{mso-height-source:auto;}
-col
-	{mso-width-source:auto;}
-br
-	{mso-data-placement:same-cell;}
-td
-	{padding-top:1px;
-	padding-right:1px;
-	padding-left:1px;
-	mso-ignore:padding;
-	color:black;
-	font-size:12.0pt;
-	font-weight:400;
-	font-style:normal;
-	text-decoration:none;
-	font-family:"Aptos Narrow", sans-serif;
-	mso-font-charset:0;
-	mso-number-format:General;
-	text-align:general;
-	vertical-align:bottom;
-	border:none;
-	mso-background-source:auto;
-	mso-pattern:auto;
-	mso-protection:locked visible;
-	white-space:nowrap;
-	mso-rotate:0;}
-.xl65
-	{text-align:center;
-	vertical-align:middle;}
-.xl66
-	{text-align:center;
-	vertical-align:middle;
-	white-space:normal;}
--->
-</style>
 </head>
 
 <body link="#467886" vlink="#96607D">
