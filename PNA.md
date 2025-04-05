@@ -155,7 +155,7 @@ href="file:///C:/Users/UNIFVI~1/AppData/Local/Temp/msohtmlclip1/01/clip_filelist
 
 Dimensão   de infraestrutura de desenvolvimento | Dimensão da equipe | Dimensão da tecnologia | Dimensão de processo | Dimensão de negócio | Total
 -- | -- | -- | -- | -- | --
-3 | 3 | 4 | 4 | 4 | 22
+4 | 5 | 5 | 4 | 4 | 22
 
 
 
