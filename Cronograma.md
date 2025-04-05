@@ -1,3 +1,3 @@
 # Cronograma
 
-![image](https://github.com/user-attachments/assets/ff1ee634-dad3-4cc2-82d5-065efd164c1b)
+![image](https://github.com/user-attachments/assets/e9cf3fc0-0d54-4bc1-9e39-ccbd92393861)
