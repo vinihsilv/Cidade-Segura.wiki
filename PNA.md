@@ -1,14 +1,3 @@
-## Custos
-
-### Esforço (em horas) = 22 PUC * 20 horas = 440 horas​
-
-### Dias Trabalhados = 440 horas / (3 pessoas * 8 horas/dia) = 19 dias​
-
-### Dias Trabalhados + Riscos = 19 dias + 20% = 23 dias​
-
-### Custo Total: ​
-### 23 dias * 8 horas * 3 recursos * R$70 = R$ 38.640​
-
 ## Estimativa PUC
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
@@ -173,3 +162,14 @@ Dimensão   de infraestrutura de desenvolvimento | Dimensão da equipe | Dimens�
 </body>
 
 </html>
+
+## Custos
+
+### Esforço (em horas) = 22 PUC * 20 horas = 440 horas​
+
+### Dias Trabalhados = 440 horas / (3 pessoas * 8 horas/dia) = 19 dias​
+
+### Dias Trabalhados + Riscos = 19 dias + 20% = 23 dias​
+
+### Custo Total: ​
+### 23 dias * 8 horas * 3 recursos * R$70 = R$ 38.640​
